@@ -2,9 +2,10 @@
 
 BioFix is a command-line program, written in C++17, that keeps track of the biomedical equipment in a hospital and its maintenance. It was built for the Data Structure and Programming in C++ PBL project (Team ID DSCPP-III-2026-T173).
 
-[![BioFix in 20 seconds: click to watch the demo video](media/biofix-demo.jpg)](https://github.com/TheBhaskarDev/BioFix_original/blob/main/media/biofix-demo.mp4)
 
-*BioFix in 20 seconds: click the picture to watch the demo video.*
+https://github.com/user-attachments/assets/8c34adae-a08f-4877-a867-fdb78c924f25
+
+*BioFix in 20 seconds.*
 
 Equipment is stored by department, can be searched and sorted, and is saved to text files so the data is still there the next time the program runs. Maintenance requests wait in a priority queue, so the most urgent repair is always done first. Finished repairs are kept in a history, and machines can be ranked by how long they were out of service.
 
